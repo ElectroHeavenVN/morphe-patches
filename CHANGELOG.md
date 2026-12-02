@@ -1,3 +1,9 @@
+## [1.2.0-dev.3](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.0-dev.2...v1.2.0-dev.3) (2026-12-02)
+
+### 🐛 Bug Fixes
+
+* **ZaloXposed:** Update Zalo 26.12.01 compatibility [ZaloXposed nightly-09f542c] ([f95c7ea](https://github.com/ElectroHeavenVN/morphe-patches/commit/f95c7ead065448f65622bfd01d8bca4c8edbbefb))
+
 ## [1.2.0-dev.2](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.0-dev.1...v1.2.0-dev.2) (2026-11-25)
 
 ### ✨ New Features
