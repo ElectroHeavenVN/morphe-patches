@@ -1,3 +1,33 @@
+## [1.2.0-dev.4](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.0-dev.3...v1.2.0-dev.4) (2026-12-05)
+
+### 🐛 Bug Fixes
+
+* **ZaloXposed:** Update core and native lib compat [ZaloXposed nightly-f752dae] ([50785a2](https://github.com/ElectroHeavenVN/morphe-patches/commit/50785a2b9ef6f648cb8d30e76495dc327fe268f1))
+
+## [1.2.0-dev.3](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.0-dev.2...v1.2.0-dev.3) (2026-12-02)
+
+### 🐛 Bug Fixes
+
+* **ZaloXposed:** Update Zalo 26.12.01 compatibility [ZaloXposed nightly-09f542c] ([f95c7ea](https://github.com/ElectroHeavenVN/morphe-patches/commit/f95c7ead065448f65622bfd01d8bca4c8edbbefb))
+
+## [1.2.0-dev.2](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.0-dev.1...v1.2.0-dev.2) (2026-11-25)
+
+### ✨ New Features
+
+* Update ZaloXposed nightly-3dc8ded ([8761b73](https://github.com/ElectroHeavenVN/morphe-patches/commit/8761b73133d6e340380e794bbd57a72875631c2b))
+
+## [1.2.0-dev.1](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.1.2-dev.1...v1.2.0-dev.1) (2026-11-24)
+
+### ✨ New Features
+
+* Update ZaloXposed nightly-0e4a745 ([3f9a434](https://github.com/ElectroHeavenVN/morphe-patches/commit/3f9a434b139b7cd4074bd3d9c1b54f689b2ef028))
+
+## [1.1.2-dev.1](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.1.1...v1.1.2-dev.1) (2026-11-23)
+
+### 🐛 Bug Fixes
+
+* False positives in Morphe patch detection ([a3efd74](https://github.com/ElectroHeavenVN/morphe-patches/commit/a3efd7486c27405c057a42132f9aedd5dd63f857))
+
 ## [1.1.1](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.1.0...v1.1.1) (2026-11-22)
 
 ### 🐛 Bug Fixes
