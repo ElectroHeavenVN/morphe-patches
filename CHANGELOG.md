@@ -1,3 +1,9 @@
+## [1.2.0-dev.6](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.0-dev.5...v1.2.0-dev.6) (2026-12-07)
+
+### ✨ New Features
+
+* add custom theme ([173753e](https://github.com/ElectroHeavenVN/morphe-patches/commit/173753efdc2c69f8a5029a29226f4bc108b6fceb))
+
 ## [1.2.0-dev.5](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.0-dev.4...v1.2.0-dev.5) (2026-12-05)
 
 ### ✨ New Features
