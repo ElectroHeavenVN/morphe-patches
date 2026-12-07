@@ -2,6 +2,14 @@
 
 Morphe patches for Android apps.
 
+Join our **[Discord server](https://discord.gg/33cqtZU7Ux)** to discuss about ZaloXposed, share ideas, exchange knowledge, and connect with other community members!
+
+<div align="center"> 
+
+[![Discord server (invite with linked roles)](https://discord.com/api/guilds/1115634791321190420/widget.png?style=banner3)](https://discord.gg/33cqtZU7Ux)
+
+</div>
+
 ## ❓ About
 
 > [!IMPORTANT]
