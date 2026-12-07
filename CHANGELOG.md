@@ -1,3 +1,9 @@
+## [1.2.0-dev.7](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.0-dev.6...v1.2.0-dev.7) (2026-12-07)
+
+### 🐛 Bug Fixes
+
+* add cert hash to manifest instead of its value ([455f9d6](https://github.com/ElectroHeavenVN/morphe-patches/commit/455f9d66a5a9a006ca0667de7a3622ce0c4eee8b))
+
 ## [1.2.0-dev.6](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.0-dev.5...v1.2.0-dev.6) (2026-12-07)
 
 ### ✨ New Features
