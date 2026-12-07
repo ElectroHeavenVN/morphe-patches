@@ -3,6 +3,7 @@ package io.github.electroheavenvn.patches.zalo
 import app.morphe.patcher.patch.AppTarget
 import app.morphe.patcher.patch.Compatibility
 import app.morphe.patcher.patch.SupportedAbi
+import java.security.MessageDigest
 
 object Constants {
     val COMPATIBILITY_ZALO = Compatibility(
@@ -45,8 +46,8 @@ object Constants {
             )
         ),
     )
-    
-    val ZINGTALK_CERT =
+
+    private val ZINGTALK_CERT_DER_HEX =
         """
         3082019d30820106a00302010202044f178971300d06092a864886f70d0101
         05050030133111300f060355040313087a696e6774616c6b301e170d313230
@@ -63,4 +64,11 @@ object Constants {
         32154c11680e647e605c0e8612702c70524324a611424c69c4d3e43a275655
         1eec5f4e4de966331194c74484a1
         """.trimIndent().replace("\n", "")
+
+    val ZINGTALK_CERT: String = MessageDigest.getInstance("SHA-1")
+        .digest(ZINGTALK_CERT_DER_HEX.chunked(2).map {
+            it.toInt(16).toByte()
+        }.toByteArray()).joinToString("") {
+            (it.toInt() and 0xff).toString(16).padStart(2, '0')
+        }
 }
