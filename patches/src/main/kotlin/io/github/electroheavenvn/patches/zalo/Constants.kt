@@ -1,4 +1,4 @@
-package io.github.electroheavenvn.patches.zalo.shared
+package io.github.electroheavenvn.patches.zalo
 
 import app.morphe.patcher.patch.AppTarget
 import app.morphe.patcher.patch.Compatibility

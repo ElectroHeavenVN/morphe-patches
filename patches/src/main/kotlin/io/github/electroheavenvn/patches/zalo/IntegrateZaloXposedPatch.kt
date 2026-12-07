@@ -1,12 +1,11 @@
-package io.github.electroheavenvn.patches.zalo.xposed
+package io.github.electroheavenvn.patches.zalo
 
 import app.morphe.patcher.patch.booleanOption
 import app.morphe.patcher.patch.patch
 import app.morphe.patcher.patch.stringOption
 import io.github.electroheavenvn.patches.shared.loader.XposedLoader
 import io.github.electroheavenvn.patches.shared.loader.integrateXposedLoader
-import io.github.electroheavenvn.patches.zalo.misc.writeMicroGManifestPatch
-import io.github.electroheavenvn.patches.zalo.shared.Constants.COMPATIBILITY_ZALO
+import io.github.electroheavenvn.patches.zalo.Constants.COMPATIBILITY_ZALO
 
 private val loaderOption = stringOption(
     key = "loader",
