@@ -5,6 +5,8 @@ smali = "a68ae1212f"
 gson = "2.15.0"
 animalsniffer = "2.0.1"
 gummy-bears = "0.16.0"
+hiddenapibypass = "+"
+stub = "+"
 
 [libraries]
 gson = { module = "com.google.code.gson:gson", version.ref = "gson" }
@@ -12,6 +14,8 @@ android-api-signature = { module = "com.toasttab.android:gummy-bears-api-26", ve
 # Gradle plugins adds the dependency during build, this declaration is here only for dependabot to provide updates.
 #noinspection UnusedVersionCatalogEntry
 morphe-patcher = { module = "app.morphe:morphe-patcher", version.ref = "morphe-patcher" }
+hiddenapibypass = { module = "org.lsposed.hiddenapibypass:hiddenapibypass", version.ref = "hiddenapibypass" }
+stub = { module = "dev.rikka.hidden:stub", version.ref = "stub" }
 
 [plugins]
 animalsniffer = { id = "ru.vyarus.animalsniffer", version.ref = "animalsniffer" }

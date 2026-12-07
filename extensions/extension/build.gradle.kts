@@ -4,10 +4,6 @@ extension {
 
 android {
     namespace = "ehvn.ext"
-
-    defaultConfig {
-        multiDexEnabled = false
-    }
 }
 
 configurations.configureEach {

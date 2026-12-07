@@ -47,11 +47,6 @@ fun integrateXposedLoader(
         )
     }
 
-    val largestDexIndex = listApkEntries()
-        .asSequence()
-        .mapNotNull { entry -> DEX_NAME.matchEntire(entry)?.groupValues?.get(1)?.toIntOrNull() ?: if (entry == "classes.dex") 1 else null }
-        .maxOrNull() ?: 0
-
     when (loader) {
         XposedLoader.NPATCH -> {
             val config = NPatchConfig(
@@ -62,9 +57,6 @@ fun integrateXposedLoader(
             )
             val configBytes = config.toJsonBytes()
 
-            copyResource("npatch/metaloader.dex", "classes${largestDexIndex + 1 
-                    + 1 // extensions dex takes our place
-            }.dex")
             copyResource("npatch/loader.bin", "assets/npatch/loader.bin")
             resourceFile("assets/npatch/config.json").writeBytes(configBytes)
             copyResource("modules/app-release.apk", "assets/npatch/modules/io.github.electroheavenvn.zaloxposed.apk")
@@ -91,9 +83,6 @@ fun integrateXposedLoader(
             )
             val configBytes = config.toJsonBytes()
 
-            copyResource("lspatch/metaloader.dex", "classes${largestDexIndex + 1
-                    + 1 // extensions dex takes our place
-            }.dex")
             copyResource("lspatch/loader_patched.dex", "assets/lspatch/loader.dex")
             resourceFile("assets/lspatch/config.json").writeBytes(configBytes)
             copyResource("modules/app-release.apk", "assets/lspatch/modules/io.github.electroheavenvn.zaloxposed.apk")
