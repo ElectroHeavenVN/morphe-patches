@@ -1,3 +1,9 @@
+## [1.2.0-dev.8](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.0-dev.7...v1.2.0-dev.8) (2026-12-10)
+
+### ✨ New Features
+
+* **ZaloXposed:** Install theme from link [ZaloXposed nightly-b225bc6] ([8d12835](https://github.com/ElectroHeavenVN/morphe-patches/commit/8d1283540339a513d8b96ce56c6fb04e370e22ad))
+
 ## [1.2.0-dev.7](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.0-dev.6...v1.2.0-dev.7) (2026-12-07)
 
 ### 🐛 Bug Fixes
