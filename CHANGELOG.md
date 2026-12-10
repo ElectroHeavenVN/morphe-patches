@@ -1,3 +1,9 @@
+## [1.2.0-dev.9](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.0-dev.8...v1.2.0-dev.9) (2026-12-10)
+
+### 🐛 Bug Fixes
+
+* top row tab foreground color ([6e252cf](https://github.com/ElectroHeavenVN/morphe-patches/commit/6e252cfef19eaef29297b5064cc7e70f32268a6c))
+
 ## [1.2.0-dev.8](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.0-dev.7...v1.2.0-dev.8) (2026-12-10)
 
 ### ✨ New Features
