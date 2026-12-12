@@ -1,3 +1,9 @@
+## [1.2.0-dev.10](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.0-dev.9...v1.2.0-dev.10) (2026-12-12)
+
+### 🐛 Bug Fixes
+
+* **ZaloXposed:** port a part of MorphePatchesDetector to Java [ZaloXposed nightly-f7bd292] ([4c6834a](https://github.com/ElectroHeavenVN/morphe-patches/commit/4c6834a18673179434a0d0a62ed47927b50815f0))
+
 ## [1.2.0-dev.9](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.0-dev.8...v1.2.0-dev.9) (2026-12-10)
 
 ### 🐛 Bug Fixes
