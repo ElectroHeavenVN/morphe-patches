@@ -34,7 +34,7 @@ object Constants {
                     SupportedAbi.ARM64_V8A to 261102901,
                     SupportedAbi.ARMEABI_V7A to 261102901,
                 ),
-                description = "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+                description = "armeabi-v7a must use the LSPatch framework instead of NPatch"
             ),
             AppTarget(
                 version = "26.12.01",
@@ -42,7 +42,15 @@ object Constants {
                     SupportedAbi.ARM64_V8A to 261201901,
                     SupportedAbi.ARMEABI_V7A to 261201901,
                 ),
-                description = "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+                description = "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            ),
+            AppTarget(
+                version = "26.12.02",
+                versionCodes = mapOf(
+                    SupportedAbi.ARM64_V8A to 261202903,
+                    SupportedAbi.ARMEABI_V7A to 261202903,
+                ),
+                description = "armeabi-v7a must use the LSPatch framework instead of NPatch"
             )
         ),
     )
