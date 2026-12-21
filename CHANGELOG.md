@@ -1,3 +1,9 @@
+## [1.2.0-dev.11](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.0-dev.10...v1.2.0-dev.11) (2026-12-21)
+
+### 🐛 Bug Fixes
+
+* **ZaloXposed:** continue hooking even if 1 hook fails [ZaloXposed nightly-cc573e3] ([df824fb](https://github.com/ElectroHeavenVN/morphe-patches/commit/df824fba5748df7aa167d39ffc40444f44b0b7f0))
+
 ## [1.2.0-dev.10](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.0-dev.9...v1.2.0-dev.10) (2026-12-12)
 
 ### 🐛 Bug Fixes

@@ -1,12 +1,12 @@
 # Patches
 
-> Generated from `patches-list.json` — **v1.2.0-dev.10** (`dev`) · **24 patches** across **1 app** · back to [README](README.md)
+> Generated from `patches-list.json` — **v1.2.0-dev.11** (`dev`) · **24 patches** across **1 app** · back to [README](README.md)
 
 ---
 
 ## Zalo (com.zing.zalo)
 
-**Supported versions:** `26.09.01` `26.10.01` `26.10.02` `26.11.01` `26.11.02` `26.12.01`
+**Supported versions:** `26.09.01` `26.10.01` `26.10.02` `26.11.01` `26.11.02` `26.12.01` `26.12.02`
 
 | Patch | Details |
 |---|---|

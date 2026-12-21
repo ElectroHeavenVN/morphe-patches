@@ -1,6 +1,6 @@
 {
   "NOTE": "Do NOT manually edit this file. This file is automatically updated when semantic release (release.yml) runs. Manually editing this file can break your releases and break third party tools that use this file. If you are not using semantic release, then on every release regenerate this file by running \"./gradlew generatePatchesList\" and commit patches-list.json with patches-bundle.json",
-  "version": "1.2.0-dev.10",
+  "version": "1.2.0-dev.11",
   "patches": [
     {
       "name": "Block ads & tracking",
@@ -61,7 +61,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -71,7 +71,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -137,7 +147,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -147,7 +157,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -213,7 +233,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -223,7 +243,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -299,7 +329,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -309,7 +339,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -375,7 +415,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -385,7 +425,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -451,7 +501,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -461,7 +511,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -527,7 +587,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -537,7 +597,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -603,7 +673,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -613,7 +683,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -679,7 +759,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -689,7 +769,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -755,7 +845,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -765,7 +855,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -831,7 +931,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -841,7 +941,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -907,7 +1017,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -917,7 +1027,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -983,7 +1103,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -993,7 +1113,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -1059,7 +1189,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -1069,7 +1199,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -1135,7 +1275,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -1145,7 +1285,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -1211,7 +1361,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -1221,7 +1371,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -1318,7 +1478,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -1328,7 +1488,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -1394,7 +1564,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -1404,7 +1574,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -1470,7 +1650,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -1480,7 +1660,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -1546,7 +1736,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -1556,7 +1746,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -1622,7 +1822,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -1632,7 +1832,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -1698,7 +1908,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -1708,7 +1918,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -1774,7 +1994,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -1784,7 +2004,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
@@ -1850,7 +2080,7 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             },
             {
               "version": "26.12.01",
@@ -1860,7 +2090,17 @@
               },
               "isExperimental": false,
               "minSdk": null,
-              "description": "armeabi-v7a must use the experimental LSPatch framework instead of NPatch"
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
+            },
+            {
+              "version": "26.12.02",
+              "versionCodes": {
+                "ARM64_V8A": 261202903,
+                "ARMEABI_V7A": 261202903
+              },
+              "isExperimental": false,
+              "minSdk": null,
+              "description": "armeabi-v7a must use the LSPatch framework instead of NPatch"
             }
           ]
         }
