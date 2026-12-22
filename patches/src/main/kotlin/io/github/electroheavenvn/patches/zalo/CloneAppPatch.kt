@@ -1,10 +1,9 @@
-package io.github.electroheavenvn.patches.zalo.misc
+package io.github.electroheavenvn.patches.zalo
 
 import app.morphe.patcher.patch.document
 import app.morphe.patcher.patch.patch
 import app.morphe.patcher.patch.stringOption
-import io.github.electroheavenvn.patches.zalo.shared.Constants.COMPATIBILITY_ZALO
-import io.github.electroheavenvn.patches.zalo.xposed.integrateZaloXposedPatch
+import io.github.electroheavenvn.patches.zalo.Constants.COMPATIBILITY_ZALO
 
 import org.w3c.dom.Document
 import org.w3c.dom.Element

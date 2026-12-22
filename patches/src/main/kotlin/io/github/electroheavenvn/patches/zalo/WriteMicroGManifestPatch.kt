@@ -1,9 +1,9 @@
-package io.github.electroheavenvn.patches.zalo.misc
+package io.github.electroheavenvn.patches.zalo
 
 import app.morphe.patcher.patch.document
 import app.morphe.patcher.patch.patch
-import io.github.electroheavenvn.patches.zalo.shared.Constants.COMPATIBILITY_ZALO
-import io.github.electroheavenvn.patches.zalo.shared.Constants.ZINGTALK_CERT
+import io.github.electroheavenvn.patches.zalo.Constants.COMPATIBILITY_ZALO
+import io.github.electroheavenvn.patches.zalo.Constants.ZINGTALK_CERT
 import org.w3c.dom.Element
 
 private val MICROG_PACKAGES = listOf(
