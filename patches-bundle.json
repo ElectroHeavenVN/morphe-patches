@@ -1,8 +1,8 @@
 {
-  "created_at": "2026-12-27T08:36:17",
-  "description": "## [1.2.1-dev.1](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.0...v1.2.1-dev.1) (2026-12-27)\n\n### 🐛 Bug Fixes\n\n* **ZaloXposed:** Download link for MicroG RE and account type for Morphe MicroG [ZaloXposed nightly-76abf68] ([f9e006d](https://github.com/ElectroHeavenVN/morphe-patches/commit/f9e006d5b4c8559b0b891b62f24148e70b72638a))",
-  "download_url": "https://github.com/ElectroHeavenVN/morphe-patches/releases/download/v1.2.1-dev.1/patches-1.2.1-dev.1.mpp",
+  "created_at": "2026-12-27T12:25:57",
+  "description": "## [1.2.1-dev.2](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.1-dev.1...v1.2.1-dev.2) (2026-12-27)\n\n### 🐛 Bug Fixes\n\n* **ZaloXposed:** crash in native code [ZaloXposed nightly-3fd0f4b] ([b5db7ae](https://github.com/ElectroHeavenVN/morphe-patches/commit/b5db7ae0c88e13b9ccec98bf2ce9b0d484005d91))",
+  "download_url": "https://github.com/ElectroHeavenVN/morphe-patches/releases/download/v1.2.1-dev.2/patches-1.2.1-dev.2.mpp",
   "signature_download_url": "",
-  "version": "1.2.1-dev.1",
+  "version": "1.2.1-dev.2",
   "public_key": "UXL94ioWEECkQI3e1eMWBlFDgGo2O21B5YHJtLZzck0="
 }
