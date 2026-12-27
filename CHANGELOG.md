@@ -1,3 +1,9 @@
+## [1.2.1-dev.1](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.0...v1.2.1-dev.1) (2026-12-27)
+
+### 🐛 Bug Fixes
+
+* **ZaloXposed:** Download link for MicroG RE and account type for Morphe MicroG [ZaloXposed nightly-76abf68] ([f9e006d](https://github.com/ElectroHeavenVN/morphe-patches/commit/f9e006d5b4c8559b0b891b62f24148e70b72638a))
+
 ## [1.2.0](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.1.1...v1.2.0) (2026-12-22)
 
 ### ✨ New Features
