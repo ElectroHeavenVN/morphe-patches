@@ -1,3 +1,15 @@
+## [1.2.1-dev.2](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.1-dev.1...v1.2.1-dev.2) (2026-12-27)
+
+### 🐛 Bug Fixes
+
+* **ZaloXposed:** crash in native code [ZaloXposed nightly-3fd0f4b] ([b5db7ae](https://github.com/ElectroHeavenVN/morphe-patches/commit/b5db7ae0c88e13b9ccec98bf2ce9b0d484005d91))
+
+## [1.2.1-dev.1](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.2.0...v1.2.1-dev.1) (2026-12-27)
+
+### 🐛 Bug Fixes
+
+* **ZaloXposed:** Download link for MicroG RE and account type for Morphe MicroG [ZaloXposed nightly-76abf68] ([f9e006d](https://github.com/ElectroHeavenVN/morphe-patches/commit/f9e006d5b4c8559b0b891b62f24148e70b72638a))
+
 ## [1.2.0](https://github.com/ElectroHeavenVN/morphe-patches/compare/v1.1.1...v1.2.0) (2026-12-22)
 
 ### ✨ New Features

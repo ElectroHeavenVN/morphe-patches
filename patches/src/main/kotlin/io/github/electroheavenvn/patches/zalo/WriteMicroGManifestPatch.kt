@@ -7,6 +7,7 @@ import io.github.electroheavenvn.patches.zalo.Constants.ZINGTALK_CERT
 import org.w3c.dom.Element
 
 private val MICROG_PACKAGES = listOf(
+    "app.morphe.android.gms",
     "app.revanced.android.gms",
     "app.reseam.android.gms",
     "com.mgoogle.android.gms",
